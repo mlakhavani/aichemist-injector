@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AIchemist Idea Bank</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="logo-icon">⚗️</span>
+      <span class="logo-text">Idea Bank</span>
+    </header>
+
+    <!-- Title -->
+    <div class="field-group">
+      <label class="field-label" for="titleInput">Idea Title</label>
+      <input
+        id="titleInput"
+        class="field-input"
+        type="text"
+        placeholder="Short title for this idea…"
+        autocomplete="off"
+        spellcheck="true"
+      />
+    </div>
+
+    <!-- Content -->
+    <div class="field-group">
+      <div class="field-label-row">
+        <label class="field-label" for="contentInput">Content</label>
+        <button id="grabBtn" class="grab-btn">⬇ Grab selected text</button>
+      </div>
+      <textarea
+        id="contentInput"
+        class="field-textarea"
+        placeholder="Select text on any webpage and click 'Grab selected text' — or paste here."
+        rows="7"
+        spellcheck="true"
+      ></textarea>
+      <div class="char-count"><span id="charCount">0</span> characters</div>
+    </div>
+
+    <!-- Action -->
+    <button id="sendBtn" class="send-btn" disabled>
+      Add to Idea Bank
+    </button>
+
+    <div id="statusMsg" class="status hidden"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
